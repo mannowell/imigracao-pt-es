@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Calculadora Custo de Vida</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f8fafc;color:#1f2937;line-height:1.7;padding:20px}
+.container{max-width:800px;margin:0 auto;background:white;border-radius:12px;padding:40px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+h1{font-size:1.8rem;color:#046A38;border-bottom:3px solid #046A38;padding-bottom:12px;margin-bottom:24px}
+h2{font-size:1.4rem;color:#065f46;margin-top:32px;margin-bottom:12px}
+h3{font-size:1.15rem;color:#1f2937;margin-top:24px;margin-bottom:8px}
+p{margin-bottom:12px}
+ul,ol{margin:8px 0 16px 24px}
+li{margin-bottom:4px}
+hr{border:none;border-top:1px solid #e5e7eb;margin:24px 0}
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{border:1px solid #e5e7eb;padding:8px 12px;text-align:left;font-size:.95rem}
+th{background:#046A38;color:white;font-weight:600}
+tr:nth-child(even){background:#f8fafc}
+</style></head>
+<body><div class="container"><h1>Calculadora Custo de Vida</h1><p>Preencha com seus valores.</p><table>
+<tr><th>Categoria</th><th>Item</th><th>Lisboa</th><th>Porto</th><th>Braga</th><th>Faro</th><th>Coimbra</th><th>Leiria</th><th>Madrid</th><th>Barcelona</th><th>Valencia</th><th>Sevilha</th><th>Formula_Explicacao</th><th>Observacoes</th></tr>
+<tr><td>Aluguel</td><td>Aluguel T1 Centro</td><td>1414</td><td>1146</td><td>818</td><td>912</td><td>780</td><td>832</td><td>1200</td><td>1300</td><td>700</td><td>650</td><td>Valor médio Numbeo jun/2026</td><td>Varia ±30% por bairro</td></tr>
+<tr><td>Aluguel</td><td>Aluguel T1 Fora Centro</td><td>1061</td><td>851</td><td>654</td><td>795</td><td>620</td><td>680</td><td>900</td><td>950</td><td>550</td><td>500</td><td>Valor médio Numbeo jun/2026</td><td></td></tr>
+<tr><td>Aluguel</td><td>Aluguel T3 Centro</td><td>2493</td><td>2048</td><td>1306</td><td>1550</td><td>2340</td><td>2496</td><td>2200</td><td>2500</td><td>1200</td><td>1100</td><td>Valor médio Numbeo jun/2026</td><td>Família 3+ pessoas</td></tr>
+<tr><td>Aluguel</td><td>Aluguel T3 Fora Centro</td><td>1703</td><td>1486</td><td>987</td><td>1340</td><td>1240</td><td>1360</td><td>1600</td><td>1800</td><td>900</td><td>850</td><td>Valor médio Numbeo jun/2026</td><td></td></tr>
+<tr><td>Aluguel</td><td>Caução (meses)</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>meses de aluguel</td><td>Médias 2-3 meses</td></tr>
+<tr><td>Aluguel</td><td>Fiador/Seguro Caução</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>0=Não, 1=Sim</td><td>Seguro caução ~€200-400/ano</td></tr>
+<tr><td>Utilidades</td><td>Energia + Gas</td><td>85</td><td>85</td><td>85</td><td>85</td><td>80</td><td>80</td><td>100</td><td>100</td><td>90</td><td>90</td><td>Valor médio mensal casal</td><td>Inverno +20-30%</td></tr>
+<tr><td>Utilidades</td><td>Agua</td><td>35</td><td>35</td><td>35</td><td>35</td><td>30</td><td>30</td><td>40</td><td>40</td><td>35</td><td>35</td><td>Valor médio mensal casal</td><td>Municipal</td></tr>
+<tr><td>Utilidades</td><td>Internet TV Telefone</td><td>40</td><td>40</td><td>40</td><td>40</td><td>35</td><td>35</td><td>50</td><td>50</td><td>45</td><td>45</td><td>Pacote básico</td><td>Vodafone/MEO/NOS (PT) | Movistar/Orange (ES)</td></tr>
+<tr><td>Alimentacao</td><td>Supermercado Casal</td><td>450</td><td>400</td><td>350</td><td>350</td><td>300</td><td>300</td><td>450</td><td>450</td><td>350</td><td>320</td><td>Valor médio mensal</td><td>Cabaz €254/mar26 (PT)</td></tr>
+<tr><td>Alimentacao</td><td>Supermercado Solteiro</td><td>250</td><td>220</td><td>200</td><td>200</td><td>180</td><td>180</td><td>230</td><td>230</td><td>200</td><td>180</td><td>Valor médio mensal</td><td></td></tr>
+<tr><td>Alimentacao</td><td>Comer Fora (2 pessoas medio)</td><td>45</td><td>45</td><td>42</td><td>38</td><td>40</td><td>40</td><td>50</td><td>55</td><td>40</td><td>35</td><td>Restaurante médio 1x/semana</td><td></td></tr>
+<tr><td>Alimentacao</td><td>McMeal McDonalds</td><td>8.5</td><td>8.5</td><td>8.5</td><td>8.5</td><td>8.5</td><td>8.5</td><td>9.5</td><td>9.5</td><td>9.5</td><td>9.5</td><td>Referência rápida</td><td></td></tr>
+<tr><td>Transporte</td><td>Passe Municipal</td><td>30</td><td>30</td><td>14</td><td>13.8</td><td>12</td><td>18</td><td>45</td><td>45</td><td>30</td><td>30</td><td>Mensal por pessoa</td><td>Passe Navegante (PT) | CRTM (ES)</td></tr>
+<tr><td>Transporte</td><td>Passe Metropolitano</td><td>40</td><td>40</td><td>28</td><td>25</td><td>20</td><td>40</td><td>55</td><td>55</td><td>40</td><td>40</td><td>Mensal por pessoa</td><td>Área metropolitana completa</td></tr>
+<tr><td>Transporte</td><td>Passe Familia Teto</td><td>80</td><td>80</td><td>56</td><td>50</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Máximo família/mês</td><td>Desconto família PT</td></tr>
+<tr><td>Transporte</td><td>Carro Combustivel</td><td>200</td><td>200</td><td>200</td><td>200</td><td>200</td><td>200</td><td>180</td><td>180</td><td>180</td><td>180</td><td>€/mês estimado</td><td>Gasolina €1.70 (PT) €1.50 (ES)</td></tr>
+<tr><td>Transporte</td><td>Carro Seguro</td><td>200</td><td>200</td><td>200</td><td>200</td><td>200</td><td>200</td><td>300</td><td>300</td><td>250</td><td>250</td><td>€/ano estimado</td><td>Obrigatório</td></tr>
+<tr><td>Saude</td><td>Seguro Privado Pessoa</td><td>60</td><td>60</td><td>60</td><td>60</td><td>60</td><td>60</td><td>100</td><td>100</td><td>80</td><td>80</td><td>Mensal</td><td>Multicare/Medis/Allianz (PT)</td></tr>
+<tr><td>Saude</td><td>Seguro Familiar</td><td>150</td><td>150</td><td>150</td><td>150</td><td>150</td><td>150</td><td>300</td><td>300</td><td>250</td><td>250</td><td>Mensal família 4</td><td>Coletivo mais barato</td></tr>
+<tr><td>Saude</td><td>Urgencia Nao Referenciada</td><td>18</td><td>18</td><td>18</td><td>18</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Por episódio</td><td>SNS Portugal apenas</td></tr>
+<tr><td>Lazer</td><td>Lazer Casal</td><td>350</td><td>300</td><td>250</td><td>250</td><td>250</td><td>250</td><td>350</td><td>350</td><td>250</td><td>250</td><td>Mensal</td><td>Subjetivo</td></tr>
+<tr><td>Lazer</td><td>Lazer Solteiro</td><td>200</td><td>180</td><td>150</td><td>150</td><td>150</td><td>150</td><td>200</td><td>200</td><td>150</td><td>150</td><td>Mensal</td><td></td></tr>
+<tr><td>Educacao</td><td>Creche Privada</td><td>400</td><td>400</td><td>350</td><td>350</td><td>350</td><td>350</td><td>500</td><td>550</td><td>400</td><td>350</td><td>Mensal por criança</td><td>350-500 PT</td></tr>
+<tr><td>Educacao</td><td>Escola Privada Mensal</td><td>400</td><td>400</td><td>350</td><td>350</td><td>350</td><td>350</td><td>600</td><td>700</td><td>500</td><td>450</td><td>Mensal</td><td>€1800-5100/ano</td></tr>
+<tr><td>Educacao</td><td>Universidade Publica CPLP</td><td>3300</td><td>3300</td><td>3300</td><td>3300</td><td>3300</td><td>3300</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Anual (ex: FEUP)</td><td>Varia por curso</td></tr>
+<tr><td>Visto_D7</td><td>Renda Minima Titular</td><td>920</td><td>920</td><td>920</td><td>920</td><td>920</td><td>920</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Mensal (100% SMN)</td><td>SMN 2026 = €920</td></tr>
+<tr><td>Visto_D7</td><td>Renda Minima Conjuge</td><td>460</td><td>460</td><td>460</td><td>460</td><td>460</td><td>460</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Mensal (50% SMN)</td><td></td></tr>
+<tr><td>Visto_D7</td><td>Renda Minima Filho</td><td>276</td><td>276</td><td>276</td><td>276</td><td>276</td><td>276</td><td>0</td><td>0</td><td>0</td><td>0</td><td>Mensal (30% SMN)</td><td></td></tr>
+<tr><td>Visto_D7</td><td>Reserva Conta Titular</td><td>11040</td><td>11040</td><td>11040</td><td>11040</td><td>11040</td><td>11040</td><td>0</td><td>0</td><td>0</td><td>0</td><td>12x renda titular</td><td>Depósito em conta PT</td></tr>
+<tr><td>Visto_D7</td><td>Taxa Consular BRL</td><td>644.62</td><td>644.62</td><td>644.62</td><td>644.62</td><td>644.62</td><td>644.62</td><td>0</td><td>0</td><td>0</td><td>0</td><td>R$</td><td>Maio 2026</td></tr>
+<tr><td>Visto_D7</td><td>Taxa Total BRL</td><td>806.40</td><td>806.40</td><td>806.40</td><td>806.40</td><td>806.40</td><td>806.40</td><td>0</td><td>0</td><td>0</td><td>0</td><td>R$</td><td>Com taxas VFS</td></tr>
+<tr><td>Compra_Imovel</td><td>Preco m2 Centro</td><td>6751</td><td>4589</td><td>2225</td><td>4188</td><td>0</td><td>0</td><td>4200</td><td>4800</td><td>2100</td><td>1900</td><td>€/m²</td><td>Idealista jun/2026</td></tr>
+<tr><td>Compra_Imovel</td><td>Preco m2 Media PT</td><td>3499</td><td>3499</td><td>3499</td><td>3499</td><td>3499</td><td>3499</td><td>0</td><td>0</td><td>0</td><td>0</td><td>€/m²</td><td>Média país</td></tr>
+<tr><td>Salario</td><td>Salario Minimo</td><td>920</td><td>920</td><td>920</td><td>920</td><td>920</td><td>920</td><td>1184</td><td>1184</td><td>1184</td><td>1184</td><td>Mensal bruto</td><td>2026</td></tr>
+<tr><td>Salario</td><td>Salario Medio</td><td>1694</td><td>1694</td><td>1694</td><td>1694</td><td>1694</td><td>1694</td><td>2100</td><td>2100</td><td>2100</td><td>2100</td><td>Mensal bruto</td><td>3º tri 2025</td></tr>
+<tr><td>Conversao</td><td>EUR_BRL</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>5.90</td><td>Cotação ref</td><td>Jun 2026 ~R$5.90</td></tr>
+</table></div></body></html>
