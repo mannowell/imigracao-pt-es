@@ -49,5 +49,5 @@ Esta aplicação ajuda brasileiros no planejamento de imigração para **Portuga
 
 1. **Clone o repositório** (ou baixe os arquivos):
 ```bash
-git clone https://github.com/SEU_USUARIO/imigracao-pt-es.git
+git clone https://github.com/mannowell/imigracao-pt-es.git
 cd imigracao-pt-es
