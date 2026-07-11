@@ -14,11 +14,11 @@ import json
 from dataclasses import dataclass
 from typing import Dict, List
 from datetime import datetime
-import csv
+
 
 # ============ CONFIGURAÇÃO DA PÁGINA ============
 st.set_page_config(
-    page_title="🇵🇪🇸 Imigração PT/ES 2026",
+    page_title="🇵🇹🇪🇸 Imigração PT/ES 2026",
     page_icon="🌍",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -129,15 +129,15 @@ def calcular_custos_mensais(df: pd.DataFrame, cidade: str, familia: Familia,
             val = row[cidade].values[0]
             try:
                 return float(val) if val not in ('Sim', 'Não', '') else 0.0
-            except:
+            except (ValueError, TypeError):
                 return 0.0
         return 0.0
     
     # Calcular cada categoria
     aluguel = get_valor(aluguel_map.get(tipo_aluguel, 'Aluguel T3 Centro'))
     energia_gas = get_valor('Energia + Gas') * m['utilidades']
-    agua = get_valor('Agua') * m['utilidades']
-    internet = get_valor('Internet TV Telefone') * m['utilidades']
+    agua = get_valor('Água') * m['utilidades']
+    internet = get_valor('Internet/TV') * m['utilidades']
     
     # Alimentação
     if familia.adultos == 1 and familia.criancas == 0:
@@ -204,7 +204,7 @@ def calcular_renda_d7(df: pd.DataFrame, familia: Familia) -> Dict:
         if not row.empty:
             try:
                 return float(row['Lisboa'].values[0])
-            except:
+            except (ValueError, TypeError):
                 return 0.0
         return 0.0
     
@@ -348,7 +348,7 @@ def main():
             
             # Tabela de custos
             for categoria, valor in custos.items():
-                if categoria != 'TOTAL' and valor > 0:
+                if categoria != 'TOTAL' and valor > 0 and custos['TOTAL'] > 0:
                     pct = (valor / custos['TOTAL']) * 100
                     st.write(f"**{categoria}:**")
                     st.write(f"€{valor:,.2f} ({pct:.1f}%)")

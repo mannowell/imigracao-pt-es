@@ -74,15 +74,16 @@ streamlit run app_streamlit.py --server.port 8501
 
 ```
 imigracao-pt-es/
-├── app_streamlit.py          # Aplicação principal (Streamlit)
-├── requirements.txt          # Dependências Python
+├── app_streamlit.py              # Aplicação principal (Streamlit)
+├── calculadora-csv-template.csv  # Dados de custos por cidade
+├── calculadora-csv-template.html # Template HTML (referência)
+├── pre_partida_60_dias.csv       # Tarefas pré-partida (28 itens)
+├── primeira_semana_pt.csv        # Tarefas 1ª semana (21 itens)
+├── primeiro_mes_pt.csv           # Tarefas 1º mês (18 itens)
+├── requirements.txt              # Dependências Python
+├── .gitignore
 ├── data/
-│   ├── comparativo_completo.json   # Dados de custos por cidade
-│   └── progresso_checklists.json   # Progresso salvo dos checklists
-├── pre_partida_60_dias.csv         # Tarefas pré-partida
-├── primeira_semana_pt.csv          # Tarefas 1ª semana
-├── primeiro_mes_pt.csv             # Tarefas 1º mês
-├── calculadora-csv-template.csv    # Template para calculadora
+│   └── progresso_streamlit.json  # Progresso salvo dos checklists
 └── README.md
 ```
 

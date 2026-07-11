@@ -1,7 +1,3 @@
-# Dados gerados
-data/
-*.json
-
 # Python
 __pycache__/
 *.py[cod]
