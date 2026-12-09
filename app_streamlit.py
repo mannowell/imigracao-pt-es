@@ -135,7 +135,7 @@ def calcular_custos_mensais(df: pd.DataFrame, cidade: str, familia: Familia,
     
     # Calcular cada categoria
     aluguel = get_valor(aluguel_map.get(tipo_aluguel, 'Aluguel T3 Centro'))
-    energia_gas = get_valor('Energia + Gas') * m['utilidades']
+    energia_gas = get_valor('Energia + Gás') * m['utilidades']
     agua = get_valor('Água') * m['utilidades']
     internet = get_valor('Internet/TV') * m['utilidades']
     
